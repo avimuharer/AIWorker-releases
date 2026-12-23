@@ -1,13 +1,14 @@
 # AIWorker: הורדות
 
-קבצי ההתקנה של AIWorker (Windows 64-bit).
+תוכנת AIWorker (Windows 64-bit), בקובץ ZIP מוגן בסיסמה.
 
-**להורדה: [Releases](../../releases/latest)** ← הקובץ `AIWorker-Setup-0.1.1.exe`
+**להורדה: [Releases](../../releases/latest)** ← הקובץ `AIWorker-0.1.2-protected.zip`
 
 ## התקנה
-1. הורד את `AIWorker-Setup-0.1.1.exe` והפעל אותו. ההתקנה היא למשתמש הנוכחי ולא דורשת הרשאות מנהל.
-2. אם Windows מציג "Windows protected your PC": לחץ **More info** ואז **Run anyway**. הקובץ עדיין לא חתום דיגיטלית.
-3. אם אי אפשר להתקין: הורד את `AIWorker-Setup-0.1.1.zip`, חלץ לתיקייה והפעל את `AIWorker.exe`.
+1. הורד את קובץ ה-ZIP.
+2. חלץ אותו. התוכנה תבקש סיסמה, שאותה תקבל ממי ששלח לך את הקישור.
+3. הפעל את `AIWorker-Setup-0.1.2.exe` שבתוכו. ההתקנה היא למשתמש הנוכחי ולא דורשת הרשאות מנהל.
+4. אם Windows מציג "Windows protected your PC": לחץ **More info** ואז **Run anyway**. הקובץ עדיין לא חתום דיגיטלית.
 
 ## שימוש
 התוכנה לא כוללת מפתחות או סיסמאות. הגדרות ומפתחות נשמרים רק במחשב שלך.
